@@ -46,45 +46,61 @@ Enjoy-Japan/
 ├── js/
 │   └── script.js
 ├── images/
-│   ├── (your original pictures)
-│   └── web/            ← smaller copies used by the pages
+│   ├── site/           ← favicon, app icon, share image
+│   └── web/            ← images used by the pages (unsplash/ = photos)
 ├── index.html
 ├── daily.html
 ├── everyday.html
 ├── traffic.html
-└── culture.html
+├── culture.html
+└── sitemap.xml
 ```
 
 ## 画像 / Images
 
-- Photos (hero and category cards): [Unsplash](https://unsplash.com), free Unsplash License
-  - Home "Habits" section: Japanese breakfast tray (`photo-1653220329192-ce4d725d352a`)
-  - Everyday Japan hero: busy Shibuya crossing (`photo-1569272955884-48ca11e03183`)
-  - Culture hero: woman in kimono bowing (ojigi) (`photo-1724240953313-80567f5fa72f`)
-- Traffic hero cars: drawn with SVG + CSS (no image)
-- Illustrations: `images/` (originals) → `images/web/` (smaller copies the pages use, max 1200px)
-- 出典を書いてください / write each image's source:
+All images are stored in this repository (no images are loaded from other websites).
+
+### Photos — Unsplash (free [Unsplash License](https://unsplash.com/license))
+
+| File | Used on | Unsplash photo ID |
+|---|---|---|
+| `images/web/unsplash/tokyo-rainy-street.jpg` | home – hero, share image | `photo-1540959733332-eab4deabeeaf` |
+| `images/web/unsplash/lantern-alley.jpg` | home – places | `photo-1528360983277-13d401cdc186` |
+| `images/web/unsplash/tokyo-night-crossing.jpg` | home – places | `photo-1542051841857-5f90071e7989` |
+| `images/web/unsplash/tokyo-shop-signs.jpg` | home – places | `photo-1503899036084-c55cdd92da26` |
+| `images/web/unsplash/kyoto-pagoda.jpg` | home – places, culture section | `photo-1493976040374-85c8e12f0c0e` |
+| `images/web/unsplash/japanese-breakfast.jpg` | home – habits | `photo-1653220329192-ce4d725d352a` |
+| `images/web/unsplash/shibuya-crossing.jpg` | everyday – hero | `photo-1569272955884-48ca11e03183` |
+| `images/web/unsplash/kimono-ojigi.jpg` | culture – hero | `photo-1724240953313-80567f5fa72f` |
+
+### Illustrations
+
+`images/web/` holds smaller copies (max 1200px) of the illustrations. The large originals were removed from the repository on 2026-12-08 (they are still in the git history).
 
 | File | Used on | Source |
 |---|---|---|
-| `images/dialy_life_and_manners.jpg` | daily – hero | |
-| `images/web/aisatsu.jpg` | daily – greetings | |
-| `images/web/gomi.jpg` | daily – garbage | |
-| `images/web/shizuka.jpg` | daily – quiet in public | |
-| `images/web/itadakimasu.jpg` | daily – eating | |
-| `images/onsen-manners.jpg` | home, daily – onsen | |
-| `images/web/conbini.jpg` | everyday – konbini | |
-| `images/web/atm.jpg` | everyday – ATM | |
-| `images/web/restaurant.jpg` | everyday – restaurant | |
-| `images/web/pharmacy.jpg` | everyday – pharmacy | |
-| `images/emergency-119.jpg` | everyday – emergency | |
-| `images/web/train.jpg` | traffic – trains | |
-| `images/web/cycle.jpg` | traffic – bicycles | |
-| `images/web/road-crossing.jpg` | traffic – walking | |
-| `images/web/escalator.jpg` | traffic – escalators | |
-| `images/web/sumimasen.jpg` | culture – すみません | |
-| `images/web/arigatou.jpg` | culture – ありがとう | |
-| `images/web/onegaishimasu.jpg` | culture – お願いします | |
-| `images/web/line.jpg` | culture – waiting in line | |
-| `images/web/shops.jpg` | culture – shops | |
-| `images/web/customs.jpg` | culture – customs | |
+| `images/web/sumimasen.jpg` | culture – すみません | AI-generated with ChatGPT (OpenAI) — recorded in the original file's Content Credentials |
+| `images/dialy_life_and_manners.jpg` | daily – hero | ✍️ please fill in |
+| `images/web/aisatsu.jpg` | daily – greetings | ✍️ please fill in |
+| `images/web/gomi.jpg` | daily – garbage | ✍️ please fill in |
+| `images/web/shizuka.jpg` | daily – quiet in public | ✍️ please fill in |
+| `images/web/itadakimasu.jpg` | daily – eating | ✍️ please fill in |
+| `images/onsen-manners.jpg` | home, daily – onsen | ✍️ please fill in |
+| `images/web/conbini.jpg` | everyday – konbini | ✍️ please fill in |
+| `images/web/atm.jpg` | everyday – ATM | ✍️ please fill in |
+| `images/web/restaurant.jpg` | everyday – restaurant | ✍️ please fill in |
+| `images/web/pharmacy.jpg` | everyday – pharmacy | ✍️ please fill in |
+| `images/emergency-119.jpg` | everyday – emergency | ✍️ please fill in |
+| `images/web/train.jpg` | traffic – trains | ✍️ please fill in |
+| `images/web/cycle.jpg` | traffic – bicycles | ✍️ please fill in |
+| `images/web/road-crossing.jpg` | traffic – walking | ✍️ please fill in |
+| `images/web/escalator.jpg` | traffic – escalators | ✍️ please fill in |
+| `images/web/arigatou.jpg` | culture – ありがとう | ✍️ please fill in |
+| `images/web/onegaishimasu.jpg` | culture – お願いします | ✍️ please fill in |
+| `images/web/line.jpg` | culture – waiting in line | ✍️ please fill in |
+| `images/web/shops.jpg` | culture – shops | ✍️ please fill in |
+| `images/web/customs.jpg` | culture – customs | ✍️ please fill in |
+
+### Site icons and share image
+
+`images/site/` — favicon, app icon and the share image (`og.jpg`, made from the Unsplash photo above). Made for this site.
