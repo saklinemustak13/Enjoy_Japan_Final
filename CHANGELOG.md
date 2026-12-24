@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2 — 2026-12-25
+- Nihongo Setu link on every page: "LEARN JAPANESE ↗" in the main menu and "NIHONGO SETU (LEARN JAPANESE)" in the footer (EN / বাংলা / 日本語).
+- Home page: the Nihongo Setu promo card under the Japanese phrases, same as on the Culture page.
+
 ## v1.1 — 2026-12-08
 - All 8 Unsplash photos now stored in the repo (`images/web/unsplash/`) instead of loaded from Unsplash's servers; large ones compressed.
 - Removed 29 unused original images (≈12 MB; still in git history). Repo 16 MB → 4.4 MB.
